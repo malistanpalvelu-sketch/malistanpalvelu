@@ -1,0 +1,6 @@
+{
+  "name": "Malistan Palvelu",
+  "description": "Maanrakennus ja infrarakentaminen Kirkkonummi | Malistan Palvelu viralliset kotisivut",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
